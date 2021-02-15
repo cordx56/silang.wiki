@@ -13,3 +13,19 @@
 - [ ] for
 - [ ] !!
 - [ ] push
+
+# Interpreter (Rust edition)
+### Builtin function
+- [x] decas / ::
+- [x] =
+- [x] print / println
+- [ ] dump
+- [ ] + / - / * / /
+- [ ] += / -= / *= / /=
+- [ ] == / < / > / <= / >=
+- [ ] !
+- [ ] if
+- [ ] loop / while
+- [ ] for
+- [ ] !!
+- [ ] push
